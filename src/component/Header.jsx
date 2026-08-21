@@ -9,7 +9,7 @@ const Header = () => {
     <div className="container-fluid shadow price-details">
       <div className="row justify-content-between py-2 px-3 header-style align-items-center">
         <div className="col-2 p-0">
-          <h4 className="m-0 mobile-text text-white">Rahul E-COMMERCE sTROE</h4>
+          <h4 className="m-0 mobile-text text-white">Rahul E-COMMERCE STROE</h4>
         </div>
         <div className="col-10 d-none d-sm-flex justify-content-between p-0">
           <ul className="d-flex gap-5 m-0">
